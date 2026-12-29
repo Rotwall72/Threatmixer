@@ -13,6 +13,25 @@ class Preview {
     }
 }
 
+// button observer handling
+const observerOptions = {
+    root: buttonOverflow, // the element displaying all of the buttons with the scrollbar
+    rootMargin: "0px",
+    scrollMargin: "0px",
+    threshold: 0, // only triggers when the element is totally off-screen
+};
+
+
+const observerCallback = (buttons) => {
+    buttons.forEach((element) => {
+        const obj = element.target; // the button itself
+        if (!element.isIntersecting) {obj.style.setProperty("--content-vis", "hidden");}
+        else {obj.style.setProperty("--content-vis", "visible");}
+    });
+}
+
+const buttonObserver = new IntersectionObserver(observerCallback, observerOptions);
+
 function setUpSelectionScreen(regionData) {
     // switching previews and keyboard shortcuts off if we're on mobile
     if (isMobileDevice) {
@@ -242,6 +261,9 @@ function setUpSelectionScreen(regionData) {
                 if (region.name != "Coming Soon!") {
                     addOnClick(newRegionButton, regionData);
                 }
+
+                // testing button visibility
+                buttonObserver.observe(newRegionButton);
 
                 // finishing button set up
                 buttonResolve();

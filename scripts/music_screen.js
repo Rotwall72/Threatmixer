@@ -623,9 +623,9 @@ function setUpMusicScreen() {
                     layerFadeInterval = layer.fadeInterval;
 
                     if (layerFadeInterval != "") {clearInterval(layerFadeInterval)}
-                    layer.isMuted = true;
                     layer.bufferSource.stop();
                     layer.bufferSource.disconnect();
+                    layer = null;
 
                     switchToDark(layerButtons[layerIndex]);
                     layerButtons[layerIndex].dataset.title = " (Muted)"
@@ -809,9 +809,9 @@ function setUpMusicScreen() {
 
             for (let i = 0; i < loadedLayers.length; i++) {
                 var layer = loadedLayers[i];
-                layer.isMuted = true;
                 layer.bufferSource.stop();
                 layer.bufferSource.disconnect();
+                layer = null;
             }
 
             playAllIcon.src = "assets/images/button_icons/play_all_icon.png";

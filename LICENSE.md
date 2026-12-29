@@ -11,11 +11,11 @@ You can also find me on the [Official Rain World Discord Server](https://discord
 
 ## Contributors
 
-- [Isadragon](https://isadragon.dev/) (Personal Website): Pixel Art, Playtesting, & Creative Assistence
-- [ParraKoot](https://m.soundcloud.com/laurens-wallner-859047082) (Soundcloud): Main menu music, Playtesting, & Creative Assistence
-- [Budc](https://budc123.github.io/) (Personal Website): Code Assistence, Playtesting, & UI design
-- [Melncat](https://github.com/MelnCat) (Github) Code Assistence; "Sharper Button Icons" merge pull
-- [Nekomi4](https://github.com/Nekomi4) (Github) Code Assistence; "Fix selection screen previews" merge pull
+- [Isadragon](https://isadragon.dev/) (Personal Website): Pixel Art, Playtesting, & Creative Assistance
+- [ParraKoot](https://m.soundcloud.com/laurens-wallner-859047082) (Soundcloud): Main menu music, Playtesting, & Creative Assistance
+- [Budc](https://budc123.github.io/) (Personal Website): Code Assistance, Playtesting, & UI design
+- [Melncat](https://github.com/MelnCat) (Github) Code Assistance; "Sharper Button Icons" merge pull
+- [Nekomi4](https://github.com/Nekomi4) (Github) Code Assistance; "Fix selection screen previews" merge pull
 
 ## Videocult
 
@@ -113,13 +113,13 @@ Here's a full list of everyone who's region, music, and/or art is shown in this 
 - Ninjakittens
 - [Notocorda](https://www.deviantart.com/notocordada) (Deviantart)
 - [Nytrok07](www.youtube.com/@filonplaysgames) (Youtube)
+- [Onyx](https://youtube.com/@OnyxYeen) (Youtube)
 - [owlsquish](www.youtube.com/@owlsquish) (Youtube)
 - [Parageist](https://steamcommunity.com/id/Parageist) (Steam)
 - [Pinpoint](https://oliverlollsdesign.com/) (Personal Website)
 - [P01yphemmus](https://p01yphemmus.bandcamp.com/community) (Bandcamp)
 - [PrestoPesto](https://pestos.cafe/) (Personal Site)
 - [Prismsoup](https://prismsoup.carrd.co/) (Personal Site)
-- [Porter Foamer](https://youtube.com/@josephyeen) (Youtube)
 - [qt.pi](https://steamcommunity.com/id/qt_pi_)(Steam)
 - [Ren is Taking Ten](https://www.youtube.com/channel/UCwbD6t3L5doFdyyKr6d6Qqg) (Youtube)
 - [Respite](https://www.youtube.com/channel/UCEQwQF04_sJW3HYWhpmhT8A) (Youtube)
@@ -189,7 +189,7 @@ And here's the credits by region:
 - Threat Theme by LudoCrypt
 
 ## Coastal Industry:
-- Region & Region Art by Porter Foamer
+- Region & Region Art by Onyx
 - Threat Theme by SaykioPorko
 
 ## Coastland Sector:
@@ -339,7 +339,7 @@ And here's the credits by region:
 - Threat Theme by P01yphemmus
 
 ## Overgrown Waterworks:
-- Region, Threat Theme, & Region Art by Porter Foamer
+- Region, Threat Theme, & Region Art by Onyx
 
 ## Peripheral Wreckage:
 - Region by BubbleGUMz
@@ -525,7 +525,7 @@ Below are the participates for each session:
     - [Bagbox](https://x.com/bagbox4556?s=21) (Twitter)
     - [fogyx](https://www.youtube.com/@fogyx) (Youtube) 
     - [SaykioPorko](https://www.youtube.com/channel/UCZZkji3lcDIY7h8T5C-WxIQ) (Youtube)
-    - [JosephYeen](https://youtube.com/@josephyeen) (Youtube)
+    - [Onyx](https://youtube.com/@OnyxYeen) (Youtube)
     - [Haizlbliek](https://goofybox-studios.github.io/) (Personal Website)
 
 - Session 3
@@ -534,7 +534,7 @@ Below are the participates for each session:
     - [Bagbox](https://x.com/bagbox4556?s=21) (Twitter)
     - [fogyx](https://www.youtube.com/@fogyx) (Youtube) 
     - [SaykioPorko](https://www.youtube.com/channel/UCZZkji3lcDIY7h8T5C-WxIQ) (Youtube)
-    - [JosephYeen](https://youtube.com/@josephyeen) (Youtube)
+    - [Onyx](https://youtube.com/@OnyxYeen) (Youtube)
     - [Haizlbliek](https://goofybox-studios.github.io/) (Personal Website)
     - [Parrakoot](https://soundcloud.com/laurens-wallner-859047082) (Soundcloud)
     - [Zephyrus](https://www.youtube.com/channel/UCrG6eSZq_VIlxQiEi0WSj8Q) (Youtube)
@@ -548,7 +548,7 @@ Below are the participates for each session:
     - [Budc](https://budc123.github.io/) (Personal Website)
     - [Bagbox](https://x.com/bagbox4556?s=21) (Twitter)
     - [fogyx](https://www.youtube.com/@fogyx) (Youtube) 
-    - [JosephYeen](https://youtube.com/@josephyeen) (Youtube)
+    - [Onyx](https://youtube.com/@OnyxYeen) (Youtube)
     - [Haizlbliek](https://goofybox-studios.github.io/) (Personal Website)
     - [Sako L Patatas](https://www.youtube.com/channel/UCSVoNhfzaXNclJG7U8GkoXA) (Youtube)
     - [500mils](https://www.youtube.com/@mils500) (Youtube)
@@ -558,7 +558,7 @@ Below are the participates for each session:
 - Session 5
     - [Budc](https://budc123.github.io/) (Personal Website)
     - [Bagbox](https://x.com/bagbox4556?s=21) (Twitter) 
-    - [JosephYeen](https://youtube.com/@josephyeen) (Youtube)
+    - [Onyx](https://youtube.com/@OnyxYeen) (Youtube)
     - [SaykioPorko](https://www.youtube.com/channel/UCZZkji3lcDIY7h8T5C-WxIQ) (Youtube)
     - [500mils](https://www.youtube.com/@mils500) (Youtube)
     - [Anubisrah](https://www.tumblr.com/thehappyastronaut) (Tumblr)

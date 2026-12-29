@@ -14,7 +14,7 @@ Upon first opening the page, you'll be presented with the home screen. Take a se
 - **BEGIN!**: Takes you out of the home screen and into the selection screen.
 - **ABOUT**: Displays general info about the project as well as the changelog for the current version.
 - **HELP**: Where you are now.
-- **CREDITS**: Self-explanatory. Library liscenses are also detailed here.
+- **CREDITS**: Self-explanatory. Library licenses are also detailed here.
 - **GIVE FEEDBACK**: Opens up a Google form in another tab where you can submit any comments and suggestions.
 
 You'll also notice some buttons in the corner of the screen. In the bottom left, the blue button leads to our official Discord server and the white one leads to the webpage's Github repository. Click the button in the top right of the screen to hear some wonderful menu music made by Parrakoot!
@@ -39,7 +39,7 @@ By clicking it, you'd have set the current song as one of your favorites. Favori
 
 Lastly, the two buttons in the top left of the screen and the exit and preview toggle buttons. They will both bring you back to the home screen and prevent song previews from playing respectively.
 
-Now that you can nagivate the selection screen, it's time to choose a threat theme and get mixing.
+Now that you can navigate the selection screen, it's time to choose a threat theme and get mixing.
 
 ## The Music Screen
 

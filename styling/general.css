@@ -25,6 +25,7 @@ body {
 }
 
 button {
+    content-visibility: var(--content-vis, "visible");
     padding: 3vw;   
     margin: 0.5vw;
     transition: all 0.3s ease;

@@ -45,7 +45,7 @@
     },
     {
         "id": "musicTip8",
-        "text": "Most threat themes are in 4/4 time, but other time signitures like 5/4 and 4/2 are common as well."
+        "text": "Most threat themes are in 4/4 time, but other time signatures like 5/4 and 4/2 are common as well."
     },
     {
         "id": "musicTip9",
@@ -85,7 +85,7 @@
     },
     {
         "id": "regionCount",
-        "text": "Placeholder text. See getLoadingTip() defenition for intended use."
+        "text": "Placeholder text. See getLoadingTip() definition for intended use."
     },
     {
         "id": "hint1",

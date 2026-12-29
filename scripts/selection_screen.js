@@ -21,7 +21,6 @@ const observerOptions = {
     threshold: 0, // only triggers when the element is totally off-screen
 };
 
-
 const observerCallback = (buttons) => {
     buttons.forEach((element) => {
         const obj = element.target; // the button itself
@@ -703,7 +702,7 @@ function filterRegions(regionData, searchInput, filterInput = null) {
         
         const layerPathing = region.layers[0][1],
             filePrefixIndex = layerPathing.indexOf("TH_");
-        // the +3 signifies moving 3 indexes to the right to reach the start of the ancronym
+        // the +3 signifies moving 3 indexes to the right to reach the start of the acronym
         // likewise, the +7 signifies the end of the acronym (if it's 4 chars long) starting from the TH_ prefix
         var regionAcronym = layerPathing.slice(filePrefixIndex + 3, filePrefixIndex + 7).toLowerCase();
 

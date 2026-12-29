@@ -1087,8 +1087,8 @@
         "favorited": false,
         "pathingToAudioRepo": true,
         "songCredits": "SaykioPorko",
-        "regionCredits": "Porter Foamer",
-        "artCredits": "Porter Foamer",
+        "regionCredits": "Onyx",
+        "artCredits": "Onyx",
         "layers": [
             ["tick_icon.png", "music/threat_music/mods/IZ/TH_J1 - PERC.ogg", 0],
             ["underwater_icon.png", "music/threat_music/mods/IZ/TH_J1 - WAVES.ogg", 0],
@@ -2351,9 +2351,9 @@
         "groups": ["mods", "north"],
         "favorited": false,
         "pathingToAudioRepo": true,
-        "songCredits": "Porter Foamer",
-        "regionCredits": "Porter Foamer",
-        "artCredits": "Porter Foamer",
+        "songCredits": "Onyx",
+        "regionCredits": "Onyx",
+        "artCredits": "Onyx",
         "layers": [
             ["kick_icon.png", "music/threat_music/mods/OWJ/TH_LSV2 - KICK.ogg", 0],
             ["shaker_icon.png", "music/threat_music/mods/OWJ/TH_LSV2 - SHAKER.ogg", 0],
@@ -2375,9 +2375,9 @@
         "groups": ["mods", "north"],
         "favorited": false,
         "pathingToAudioRepo": true,
-        "songCredits": "Porter Foamer",
-        "regionCredits": "Porter Foamer",
-        "artCredits": "Porter Foamer",
+        "songCredits": "Onyx",
+        "regionCredits": "Onyx",
+        "artCredits": "Onyx",
         "layers": [
             ["kick_icon.png", "music/threat_music/mods/OWJ_OLD/TH_OWJ - Kick.ogg", 0],
             ["hit_icon.png", "music/threat_music/mods/OWJ_OLD/TH_OWJ - Hits.ogg", 0],
@@ -5361,7 +5361,7 @@
         "pathingToAudioRepo": true,
         "songCredits": "Layer Shuffle Session 2 Participants",
         "regionCredits": "N/A",
-        "artCredits": "Porter Foamer",
+        "artCredits": "Onyx",
         "layers": [
             ["kick_icon.png", "music/threat_music/shuffle/2AM/TH_AM - KICK.ogg", 0],
             ["shaker_icon.png", "music/threat_music/shuffle/2AM/TH_AM - SHAKER.ogg", 0],
@@ -5386,7 +5386,7 @@
         "pathingToAudioRepo": true,
         "songCredits": "Layer Shuffle Session 2 Participants",
         "regionCredits": "N/A",
-        "artCredits": "Porter Foamer",
+        "artCredits": "Onyx",
         "layers": [
             ["kick_icon.png", "music/threat_music/shuffle/2FD/TH_FD - KICK.ogg", 0],
             ["shaker_icon.png", "music/threat_music/shuffle/2FD/TH_FD - SHAKER.ogg", 0],
@@ -5410,7 +5410,7 @@
         "pathingToAudioRepo": true,
         "songCredits": "Layer Shuffle Session 2 Participants",
         "regionCredits": "N/A",
-        "artCredits": "Porter Foamer",
+        "artCredits": "Onyx",
         "layers": [
             ["kick_icon.png", "music/threat_music/shuffle/2HR/TH_HR - KICK.mp3", 0],
             ["sea_wave_icon.png", "music/threat_music/shuffle/2HR/TH_HR - NOISE.mp3", 0],
@@ -5434,7 +5434,7 @@
         "pathingToAudioRepo": true,
         "songCredits": "Layer Shuffle Session 2 Participants",
         "regionCredits": "N/A",
-        "artCredits": "Porter Foamer",
+        "artCredits": "Onyx",
         "layers": [
             ["tribal_drums_icon.png", "music/threat_music/shuffle/2HS/TH_HS - DRUMS.ogg", 0],
             ["snare_icon.png", "music/threat_music/shuffle/2HS/TH_HS - SNARE.ogg", 0],
@@ -5458,7 +5458,7 @@
         "pathingToAudioRepo": true,
         "songCredits": "Layer Shuffle Session 2 Participants",
         "regionCredits": "N/A",
-        "artCredits": "Porter Foamer",
+        "artCredits": "Onyx",
         "layers": [
             ["kick_icon.png", "music/threat_music/shuffle/2OB/TH_OB - KICK.ogg", 0],
             ["bass_icon.png", "music/threat_music/shuffle/2OB/TH_OB - BASS.ogg", 0],
@@ -5482,7 +5482,7 @@
         "pathingToAudioRepo": true,
         "songCredits": "Layer Shuffle Session 2 Participants",
         "regionCredits": "N/A",
-        "artCredits": "Porter Foamer",
+        "artCredits": "Onyx",
         "layers": [
             ["kick_icon.png", "music/threat_music/shuffle/2SR/TH_SR - BEAT.ogg", 0],
             ["spear_tap_icon.png", "music/threat_music/shuffle/2SR/TH_SR - WEIRD.ogg", 0],
@@ -5507,7 +5507,7 @@
         "pathingToAudioRepo": true,
         "songCredits": "Layer Shuffle Session 2 Participants",
         "regionCredits": "N/A",
-        "artCredits": "Porter Foamer",
+        "artCredits": "Onyx",
         "layers": [
             ["kick_icon.png", "music/threat_music/shuffle/2SO/TH_SO - KICK.ogg", 0],
             ["perc_icon.png", "music/threat_music/shuffle/2SO/TH_SO - CLAP.ogg", 0],
@@ -5532,7 +5532,7 @@
         "pathingToAudioRepo": true,
         "songCredits": "Layer Shuffle Session 3 Participants",
         "regionCredits": "N/A",
-        "artCredits": "Porter Foamer",
+        "artCredits": "Onyx",
         "layers": [
             ["kick_icon.png", "music/threat_music/shuffle/3BS/TH_BS - KICK.ogg", 0],
             ["shaker_icon.png", "music/threat_music/shuffle/3BS/TH_BS - SHAKERPERC.ogg", 0],
@@ -5556,7 +5556,7 @@
         "pathingToAudioRepo": true,
         "songCredits": "Layer Shuffle Session 3 Participants",
         "regionCredits": "N/A",
-        "artCredits": "Porter Foamer",
+        "artCredits": "Onyx",
         "layers": [
             ["kick_icon.png", "music/threat_music/shuffle/3EM/TH_EM - KICK.mp3", 0],
             ["perc_icon.png", "music/threat_music/shuffle/3EM/TH_EM - PERC1.mp3", 0],
@@ -5580,7 +5580,7 @@
         "pathingToAudioRepo": true,
         "songCredits": "Layer Shuffle Session 3 Participants",
         "regionCredits": "N/A",
-        "artCredits": "Porter Foamer",
+        "artCredits": "Onyx",
         "layers": [
             ["kick_icon.png", "music/threat_music/shuffle/3PC/TH_PC - KICK.ogg", 0],
             ["atmos_icon.png", "music/threat_music/shuffle/3PC/TH_PC - PAD.ogg", 0],
@@ -5604,7 +5604,7 @@
         "pathingToAudioRepo": true,
         "songCredits": "Layer Shuffle Session 3 Participants",
         "regionCredits": "N/A",
-        "artCredits": "Porter Foamer",
+        "artCredits": "Onyx",
         "layers": [
             ["kick_icon.png", "music/threat_music/shuffle/3VC/TH_VC - KICK.ogg", 0],
             ["weird_icon.png", "music/threat_music/shuffle/3VC/TH_VC - PERC.ogg", 0],
@@ -5628,7 +5628,7 @@
         "pathingToAudioRepo": true,
         "songCredits": "Layer Shuffle Session 3 Participants",
         "regionCredits": "N/A",
-        "artCredits": "Porter Foamer",
+        "artCredits": "Onyx",
         "layers": [
             ["kick_icon.png", "music/threat_music/shuffle/3MS/TH_MS - KICKBASS.mp3", 0],
             ["spear_tap_icon.png", "music/threat_music/shuffle/3MS/TH_MS - PERC1.mp3", 0],
@@ -5650,7 +5650,7 @@
         "pathingToAudioRepo": true,
         "songCredits": "Layer Shuffle Session 3 Participants",
         "regionCredits": "N/A",
-        "artCredits": "Porter Foamer",
+        "artCredits": "Onyx",
         "layers": [
             ["kick_icon.png", "music/threat_music/shuffle/3NX/TH_NX - KICK.ogg", 0],
             ["bass_icon.png", "music/threat_music/shuffle/3NX/TH_NX - BASS.ogg", 0],
@@ -5673,7 +5673,7 @@
         "pathingToAudioRepo": true,
         "songCredits": "Layer Shuffle Session 3 Participants",
         "regionCredits": "N/A",
-        "artCredits": "Porter Foamer",
+        "artCredits": "Onyx",
         "layers": [
             ["shaker_icon.png", "music/threat_music/shuffle/3SF/TH_SF - SHAKER.ogg", 0],
             ["snare_icon.png", "music/threat_music/shuffle/3SF/TH_SF - PERCS.ogg", 0],
@@ -5696,7 +5696,7 @@
         "pathingToAudioRepo": true,
         "songCredits": "Layer Shuffle Session 3 Participants",
         "regionCredits": "N/A",
-        "artCredits": "Porter Foamer",
+        "artCredits": "Onyx",
         "layers": [
             ["kick_icon.png", "music/threat_music/shuffle/3SM/TH_SM - KICK.mp3", 0],
             ["perc_icon.png", "music/threat_music/shuffle/3SM/TH_SM - PERC.ogg", 0],
@@ -5720,7 +5720,7 @@
         "pathingToAudioRepo": true,
         "songCredits": "Layer Shuffle Session 3 Participants",
         "regionCredits": "N/A",
-        "artCredits": "Porter Foamer",
+        "artCredits": "Onyx",
         "layers": [
             ["kick_icon.png", "music/threat_music/shuffle/3SC/TH_SC - KICK.ogg", 0],
             ["pad_icon.png", "music/threat_music/shuffle/3SC/TH_SC - PERC.ogg", 0],
@@ -5744,7 +5744,7 @@
         "pathingToAudioRepo": true,
         "songCredits": "Layer Shuffle Session 3 Participants",
         "regionCredits": "N/A",
-        "artCredits": "Porter Foamer",
+        "artCredits": "Onyx",
         "layers": [
             ["sea_wave_icon.png", "music/threat_music/shuffle/3AC/TH_AC - NOISE.ogg", 0],
             ["kick_icon.png", "music/threat_music/shuffle/3AC/TH_AC - KICK.ogg", 0],
@@ -5768,7 +5768,7 @@
         "pathingToAudioRepo": true,
         "songCredits": "Layer Shuffle Session 3 Participants",
         "regionCredits": "N/A",
-        "artCredits": "Porter Foamer",
+        "artCredits": "Onyx",
         "layers": [
             ["kick_icon.png", "music/threat_music/shuffle/3TW/TH_TW - KICKTOM.ogg", 0],
             ["snare_icon.png", "music/threat_music/shuffle/3TW/TH_TW - DRUMS.ogg", 0],
